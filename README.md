@@ -4,6 +4,12 @@ Full-stack developer based in Bishkek, Kyrgyzstan. I build React interfaces and 
 
 [Portfolio](https://zhusupekova.github.io/) · [LinkedIn](https://www.linkedin.com/in/sezim-zhusupekova-18330a457/)
 
+## Engineering walkthroughs
+
+- **Vektor** · [Explore 20 API operations](https://zhusupekova.github.io/Vektor/api-docs/) or [run the PostgreSQL workspace](https://github.com/zhusupekova/vektor-crm#run-the-full-demo) to compare member and administrator access.
+- **SyncFlow Hub** · [Follow a payment through SQLite and the worker](https://github.com/zhusupekova/syncflow-integrations/blob/main/docs/diagrams/workflow.png) and [inspect restart and retry tests](https://github.com/zhusupekova/syncflow-integrations/blob/main/tests/payments.test.mjs).
+- **Fetchy** · [Try two tabs](https://zhusupekova.github.io/Fetchy/) in one browser. Finish a delivery in the courier dashboard and watch the pending count change in the other tab.
+
 ## Selected work
 
 | Project | What to explore | Preview |
