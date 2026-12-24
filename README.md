@@ -2,7 +2,7 @@
 
 Full-stack developer based in Bishkek, Kyrgyzstan. I build React interfaces and Node.js APIs, with a particular interest in how people use the same data across different roles.
 
-[Portfolio](https://zhusupekova.github.io/) · [LinkedIn](https://www.linkedin.com/in/sezim-zhusupekova-18330a457/)
+[Portfolio](https://sezim-zhusupekova.ai.studio/) · [GitHub Pages](https://zhusupekova.github.io/) · [LinkedIn](https://www.linkedin.com/in/sezim-zhusupekova-18330a457/)
 
 ## Engineering walkthroughs
 
