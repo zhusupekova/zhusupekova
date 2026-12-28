@@ -3,7 +3,7 @@
 **Full Stack разработчик · Бишкек, Кыргызстан**<br>
 Ищу удалённую работу на позиции Junior Full Stack Developer или стажировку Software Engineer Intern.
 
-[Портфолио](https://sezim-zhusupekova.ai.studio/) · [Резюме (PDF)](https://zhusupekova.github.io/cv/Sezim-Zhusupekova-CV-RU.pdf) · [LinkedIn](https://www.linkedin.com/in/sezim-zhusupekova-18330a457/) · [English](README.md)
+[Портфолио](https://sezim-zhusupekova.ai.studio/) · [Резюме (PDF)](https://zhusupekova.github.io/cv/Sezim-Zhusupekova-CV-RU.pdf) · [LinkedIn](https://www.linkedin.com/in/sezim-zhusupekova-18330a457/) · [Instagram](https://www.instagram.com/astreavellee/) · [English](README.md)
 
 Разрабатываю веб-приложения на React, TypeScript, Node.js и PostgreSQL. Мне интересно, как разные пользователи работают с одними и теми же данными и как сохранить согласованность данных при сбоях.
 

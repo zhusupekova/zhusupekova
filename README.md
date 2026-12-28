@@ -3,7 +3,7 @@
 **Full-stack developer · Bishkek, Kyrgyzstan**<br>
 Open to remote **Junior Full Stack Developer** and **Software Engineer Intern** roles.
 
-[Portfolio](https://sezim-zhusupekova.ai.studio/) · [Résumé (PDF)](https://zhusupekova.github.io/cv/Sezim-Zhusupekova-CV-EN.pdf) · [LinkedIn](https://www.linkedin.com/in/sezim-zhusupekova-18330a457/) · [На русском](https://github.com/zhusupekova/zhusupekova/blob/main/README.ru.md)
+[Portfolio](https://sezim-zhusupekova.ai.studio/) · [Résumé (PDF)](https://zhusupekova.github.io/cv/Sezim-Zhusupekova-CV-EN.pdf) · [LinkedIn](https://www.linkedin.com/in/sezim-zhusupekova-18330a457/) · [Instagram](https://www.instagram.com/astreavellee/) · [На русском](https://github.com/zhusupekova/zhusupekova/blob/main/README.ru.md)
 
 I build web applications with React, TypeScript, Node.js and PostgreSQL. I enjoy working on problems where different people act on the same data, from a team editing tasks to a courier completing a delivery.
 
