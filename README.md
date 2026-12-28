@@ -1,28 +1,37 @@
 # Sezim Zhusupekova
 
-Full-stack developer based in Bishkek, Kyrgyzstan. I build React interfaces and Node.js APIs, with a particular interest in how people use the same data across different roles.
+**Full-stack developer · Bishkek, Kyrgyzstan**<br>
+Open to remote **Junior Full Stack Developer** and **Software Engineer Intern** roles.
 
-[Portfolio](https://sezim-zhusupekova.ai.studio/) · [GitHub Pages](https://zhusupekova.github.io/) · [LinkedIn](https://www.linkedin.com/in/sezim-zhusupekova-18330a457/)
+[Portfolio](https://sezim-zhusupekova.ai.studio/) · [Résumé (PDF)](https://zhusupekova.github.io/cv/Sezim-Zhusupekova-CV-EN.pdf) · [LinkedIn](https://www.linkedin.com/in/sezim-zhusupekova-18330a457/) · [На русском](https://github.com/zhusupekova/zhusupekova/blob/main/README.ru.md)
 
-## Engineering walkthroughs
+I build web applications with React, TypeScript, Node.js and PostgreSQL. I enjoy working on problems where different people act on the same data, from a team editing tasks to a courier completing a delivery.
 
-- **Vektor** · [Explore 20 API operations](https://zhusupekova.github.io/Vektor/api-docs/) or [run the PostgreSQL workspace](https://github.com/zhusupekova/vektor-crm#run-the-full-demo) to compare member and administrator access.
-- **SyncFlow Hub** · [Follow a payment through SQLite and the worker](https://github.com/zhusupekova/syncflow-integrations/blob/main/docs/diagrams/workflow.png) and [inspect restart and retry tests](https://github.com/zhusupekova/syncflow-integrations/blob/main/tests/payments.test.mjs).
-- **Fetchy** · [Try two tabs](https://zhusupekova.github.io/Fetchy/) in one browser. Finish a delivery in the courier dashboard and watch the pending count change in the other tab.
+## Three projects to explore
 
-## Selected work
+### [Vektor](https://github.com/zhusupekova/vektor-crm) · Team CRM
 
-| Project | What to explore | Preview |
+What happens if a task update succeeds but its audit entry fails? I put both writes in one PostgreSQL transaction and tested that a failed log entry rolls back the edit.
+
+[Task demo](https://zhusupekova.github.io/Vektor/) · [API reference](https://zhusupekova.github.io/Vektor/api-docs/) · [Database code](https://github.com/zhusupekova/vektor-crm/blob/main/src/db/taskWrites.ts) · [Permission and rollback tests](https://github.com/zhusupekova/vektor-crm/blob/main/tests/tasks.test.mjs)
+
+### [SyncFlow Hub](https://github.com/zhusupekova/syncflow-integrations) · Payment sandbox
+
+A payment provider can send the same event twice. I stored event IDs in SQLite to prevent duplicate fulfillment across restarts and added a retry queue for failed background jobs.
+
+[Storefront demo](https://zhusupekova.github.io/SyncFlow-Hub/) · [Queue implementation](https://github.com/zhusupekova/syncflow-integrations/blob/main/server/queue.ts) · [Replay and recovery tests](https://github.com/zhusupekova/syncflow-integrations/blob/main/tests/payments.test.mjs)
+
+### [Fetchy](https://github.com/zhusupekova/fetchy-delivery) · Delivery prototype
+
+I connected the customer and courier views through shared browser state. Open the demo in two tabs of the same browser, complete a delivery in one and watch the pending count change in the other.
+
+[Delivery demo](https://zhusupekova.github.io/Fetchy/) · [Shared state](https://github.com/zhusupekova/fetchy-delivery/blob/main/src/App.tsx) · [Two-tab browser test](https://github.com/zhusupekova/fetchy-delivery/blob/main/tests/preview.test.mjs)
+
+## Frontend gallery
+
+| [AK-TISH](https://github.com/zhusupekova/ak-tish-dental) | [Sezim’s Ramen](https://github.com/zhusupekova/ramen-3d) | [Atelier](https://github.com/zhusupekova/atelier-storefront) |
 | --- | --- | --- |
-| [Vektor](https://github.com/zhusupekova/vektor-crm) · [Case study](https://github.com/zhusupekova/vektor-crm/blob/main/docs/engineering.md) | Team CRM with task permissions, project tracking and an audit log. React, Express and PostgreSQL. | [Demo](https://zhusupekova.github.io/Vektor/) |
-| [SyncFlow Hub](https://github.com/zhusupekova/syncflow-integrations) · [Case study](https://github.com/zhusupekova/syncflow-integrations/blob/main/docs/engineering.md) | A storefront integration sandbox with signed webhooks, background jobs and a retry queue. | [Demo](https://zhusupekova.github.io/SyncFlow-Hub/) |
-| [Fetchy](https://github.com/zhusupekova/fetchy-delivery) · [Case study](https://github.com/zhusupekova/fetchy-delivery/blob/main/docs/engineering.md) | Delivery prototype with a customer checkout, courier dashboard and order tracking. | [Demo](https://zhusupekova.github.io/Fetchy/) |
-| [AK-TISH](https://github.com/zhusupekova/ak-tish-dental) | Bilingual dental website with a 3D tooth model, installment calculator and appointment form. | [Demo](https://zhusupekova.github.io/AK-TISH/) |
-| [Sezim’s Ramen](https://github.com/zhusupekova/ramen-3d) | Interactive 3D ramen shop with camera controls, exploration and a playable arcade game. | [Demo](https://zhusupekova.github.io/Sezim-s-ramen/) |
-| [Atelier](https://github.com/zhusupekova/atelier-storefront) | Fashion storefront with product filters, product pages, a shopping bag and a checkout flow. | [Demo](https://zhusupekova.github.io/Atelier/) |
+| [![Dental site with a 3D tooth](https://raw.githubusercontent.com/zhusupekova/ak-tish-dental/main/docs/preview.jpg)](https://zhusupekova.github.io/AK-TISH/) | [![Interactive 3D ramen shop](https://raw.githubusercontent.com/zhusupekova/ramen-3d/main/docs/preview.jpg)](https://zhusupekova.github.io/Sezim-s-ramen/) | [![Fashion storefront](https://raw.githubusercontent.com/zhusupekova/atelier-storefront/main/docs/preview.jpg)](https://zhusupekova.github.io/Atelier/) |
+| [Bilingual booking flow](https://zhusupekova.github.io/AK-TISH/) | [Explore the 3D scene](https://zhusupekova.github.io/Sezim-s-ramen/) | [Try the shopping bag](https://zhusupekova.github.io/Atelier/) |
 
-## Background
-
-I study Software Engineering at Kyrgyz State Technical University and expect to graduate in 2027. I’m open to remote junior full-stack roles and software engineering internships.
-
-**Languages** · Kyrgyz (native), Russian (fluent), English (B2)
+I study Software Engineering at Kyrgyz State Technical University and expect to graduate in 2027. I speak Kyrgyz (native), Russian (fluent) and English (B2).
