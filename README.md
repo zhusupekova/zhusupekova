@@ -9,19 +9,19 @@ I build web applications with React, TypeScript, Node.js and PostgreSQL. I enjoy
 
 ## Three projects to explore
 
-The public demos run in the browser. For Vektor's PostgreSQL-backed API and SyncFlow's worker and SQLite ledger, follow the local setup in each repository. SyncFlow simulates payments without charging a card.
+The public demos run in the browser. For Vektor's PostgreSQL-backed API and SyncFlow's worker and SQLite ledger, follow the local setup in each repository. SyncFlow simulates payments without charging a card. In the public SyncFlow preview, server operations, including the E2E flow, are disabled.
 
 ### [Vektor](https://github.com/zhusupekova/vektor-crm) · Team CRM
 
 What happens if a task update succeeds but its audit entry fails? I put both writes in one PostgreSQL transaction and tested that a failed log entry rolls back the edit.
 
-[Task demo](https://zhusupekova.github.io/Vektor/) · [API reference](https://zhusupekova.github.io/Vektor/api-docs/) · [Database code](https://github.com/zhusupekova/vektor-crm/blob/main/src/db/taskWrites.ts) · [Permission and rollback tests](https://github.com/zhusupekova/vektor-crm/blob/main/tests/tasks.test.mjs)
+[Task demo](https://zhusupekova.github.io/Vektor/) · [API reference](https://zhusupekova.github.io/Vektor/api-docs/) · [Database code](https://github.com/zhusupekova/vektor-crm/blob/main/src/db/taskWrites.ts) · [Permission and rollback tests](https://github.com/zhusupekova/vektor-crm/blob/main/tests/tasks.test.mjs) · [CI and coverage](https://github.com/zhusupekova/vektor-crm/actions)
 
 ### [SyncFlow Hub](https://github.com/zhusupekova/syncflow-integrations) · Payment sandbox
 
 A payment provider can send the same event twice. I stored event IDs in SQLite to prevent duplicate fulfillment across restarts and added a retry queue for failed background jobs.
 
-[Storefront demo](https://zhusupekova.github.io/SyncFlow-Hub/) · [Queue implementation](https://github.com/zhusupekova/syncflow-integrations/blob/main/server/queue.ts) · [Replay and recovery tests](https://github.com/zhusupekova/syncflow-integrations/blob/main/tests/payments.test.mjs)
+[Storefront demo](https://zhusupekova.github.io/SyncFlow-Hub/) · [Queue implementation](https://github.com/zhusupekova/syncflow-integrations/blob/main/server/queue.ts) · [Replay and recovery tests](https://github.com/zhusupekova/syncflow-integrations/blob/main/tests/payments.test.mjs) · [CI and coverage](https://github.com/zhusupekova/syncflow-integrations/actions)
 
 ### [Fetchy](https://github.com/zhusupekova/fetchy-delivery) · Delivery prototype
 
