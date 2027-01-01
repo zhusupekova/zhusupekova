@@ -1,3 +1,5 @@
+![Sezim Zhusupekova — Full-stack developer · React, TypeScript, Node.js, PostgreSQL](assets/profile-banner.gif)
+
 # Sezim Zhusupekova
 
 **Full-stack developer · Bishkek, Kyrgyzstan**<br>
