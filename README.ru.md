@@ -9,19 +9,19 @@
 
 ## Три проекта с примерами кода
 
-Публичные демо работают в браузере. Для API Vektor с PostgreSQL и воркера с хранилищем SQLite в SyncFlow следуйте инструкциям локального запуска в репозиториях. SyncFlow имитирует оплату без списания средств с карты.
+Публичные демо работают в браузере. Для API Vektor с PostgreSQL и воркера с хранилищем SQLite в SyncFlow следуйте инструкциям локального запуска в репозиториях. SyncFlow имитирует оплату без списания средств с карты. В публичном демо SyncFlow серверные операции, включая сквозной сценарий, отключены.
 
 ### [Vektor](https://github.com/zhusupekova/vektor-crm) · CRM для команды
 
 Объединила изменение задачи и запись в журнал действий в одну транзакцию PostgreSQL. Если запись в журнал не проходит, изменение задачи отменяется. В тестах проверяю откат и права исполнителя.
 
-[Демо](https://zhusupekova.github.io/Vektor/) · [Документация API](https://zhusupekova.github.io/Vektor/api-docs/) · [Код](https://github.com/zhusupekova/vektor-crm/blob/main/src/db/taskWrites.ts) · [Тесты](https://github.com/zhusupekova/vektor-crm/blob/main/tests/tasks.test.mjs)
+[Демо](https://zhusupekova.github.io/Vektor/) · [Документация API](https://zhusupekova.github.io/Vektor/api-docs/) · [Код](https://github.com/zhusupekova/vektor-crm/blob/main/src/db/taskWrites.ts) · [Тесты](https://github.com/zhusupekova/vektor-crm/blob/main/tests/tasks.test.mjs) · [CI и покрытие](https://github.com/zhusupekova/vektor-crm/actions)
 
 ### [SyncFlow Hub](https://github.com/zhusupekova/syncflow-integrations) · Тестовый сервис платежей
 
 Платёжная система может прислать одно событие несколько раз. Сохраняю идентификаторы событий в SQLite, чтобы перезапуск сервера не приводил к повторной обработке заказа. Для фоновых задач реализовала очередь с повторными попытками.
 
-[Демо](https://zhusupekova.github.io/SyncFlow-Hub/) · [Очередь](https://github.com/zhusupekova/syncflow-integrations/blob/main/server/queue.ts) · [Тесты восстановления](https://github.com/zhusupekova/syncflow-integrations/blob/main/tests/payments.test.mjs)
+[Демо](https://zhusupekova.github.io/SyncFlow-Hub/) · [Очередь](https://github.com/zhusupekova/syncflow-integrations/blob/main/server/queue.ts) · [Тесты восстановления](https://github.com/zhusupekova/syncflow-integrations/blob/main/tests/payments.test.mjs) · [CI и покрытие](https://github.com/zhusupekova/syncflow-integrations/actions)
 
 ### [Fetchy](https://github.com/zhusupekova/fetchy-delivery) · Прототип сервиса доставки
 
