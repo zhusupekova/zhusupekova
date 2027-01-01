@@ -9,6 +9,8 @@ I build web applications with React, TypeScript, Node.js and PostgreSQL. I enjoy
 
 ## Three projects to explore
 
+The public demos run in the browser. For Vektor's PostgreSQL-backed API and SyncFlow's worker and SQLite ledger, follow the local setup in each repository. SyncFlow simulates payments without charging a card.
+
 ### [Vektor](https://github.com/zhusupekova/vektor-crm) · Team CRM
 
 What happens if a task update succeeds but its audit entry fails? I put both writes in one PostgreSQL transaction and tested that a failed log entry rolls back the edit.
