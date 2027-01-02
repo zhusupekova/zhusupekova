@@ -15,15 +15,15 @@
 
 ### [Vektor](https://github.com/zhusupekova/vektor-crm) · CRM для команды
 
-Объединила изменение задачи и запись в журнал действий в одну транзакцию PostgreSQL. Если запись в журнал не проходит, изменение задачи отменяется. В тестах проверяю откат и права исполнителя.
+Войдите через Google, чтобы посмотреть клиентов, проекты и задачи. Vektor сохраняет изменение задачи и запись журнала в одной транзакции PostgreSQL. Я проверила, что при ошибке записи изменение отменяется.
 
-[Демо](https://zhusupekova.github.io/Vektor/) · [Документация API](https://zhusupekova.github.io/Vektor/api-docs/) · [Код](https://github.com/zhusupekova/vektor-crm/blob/main/src/db/taskWrites.ts) · [Тесты](https://github.com/zhusupekova/vektor-crm/blob/main/tests/tasks.test.mjs) · [CI и покрытие](https://github.com/zhusupekova/vektor-crm/actions)
+[Открыть CRM](https://teamflow-crm.ai.studio/) · [Документация API](https://zhusupekova.github.io/Vektor/api-docs/) · [Код](https://github.com/zhusupekova/vektor-crm/blob/main/src/db/taskWrites.ts) · [Тесты](https://github.com/zhusupekova/vektor-crm/blob/main/tests/tasks.test.mjs) · [CI и покрытие](https://github.com/zhusupekova/vektor-crm/actions)
 
 ### [SyncFlow Hub](https://github.com/zhusupekova/syncflow-integrations) · Тестовый сервис платежей
 
-Платёжная система может прислать одно событие несколько раз. Сохраняю идентификаторы событий в SQLite, чтобы перезапуск сервера не приводил к повторной обработке заказа. Для фоновых задач реализовала очередь с повторными попытками.
+В облачной версии можно запустить расчёт аналитики и проследить за статусом задачи. В версии на GitHub я также использовала SQLite для защиты от повторной обработки платежей после перезапуска.
 
-[Демо](https://zhusupekova.github.io/SyncFlow-Hub/) · [Очередь](https://github.com/zhusupekova/syncflow-integrations/blob/main/server/queue.ts) · [Тесты восстановления](https://github.com/zhusupekova/syncflow-integrations/blob/main/tests/payments.test.mjs) · [CI и покрытие](https://github.com/zhusupekova/syncflow-integrations/actions)
+[Открыть демо очереди](https://syncflow-hub.ai.studio/) · [Очередь](https://github.com/zhusupekova/syncflow-integrations/blob/main/server/queue.ts) · [Тесты восстановления](https://github.com/zhusupekova/syncflow-integrations/blob/main/tests/payments.test.mjs) · [CI и покрытие](https://github.com/zhusupekova/syncflow-integrations/actions)
 
 ### [Fetchy](https://github.com/zhusupekova/fetchy-delivery) · Прототип сервиса доставки
 
@@ -34,7 +34,7 @@
 <details>
 <summary>Локальный запуск и ограничения демо</summary>
 
-Публичные демо работают в браузере. Для API Vektor с PostgreSQL и воркера с хранилищем SQLite в SyncFlow следуйте инструкциям локального запуска в репозиториях. SyncFlow имитирует оплату без списания средств с карты. В публичном демо SyncFlow серверные операции, включая сквозной сценарий, отключены.
+Используйте только тестовые данные. Vektor работает с Google и PostgreSQL. В SyncFlow доступны фоновые задачи, но при перезапуске облачного сервера данные могут сброситься. Проверки восстановления с SQLite относятся к отдельной версии на GitHub.
 
 </details>
 

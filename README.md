@@ -15,15 +15,15 @@ Architecture guides · [Vektor](https://github.com/zhusupekova/vektor-crm/blob/m
 
 ### [Vektor](https://github.com/zhusupekova/vektor-crm) · Team CRM
 
-What happens if a task update succeeds but its audit entry fails? I put both writes in one PostgreSQL transaction and tested that a failed log entry rolls back the edit.
+Sign in with Google to explore clients, projects and tasks. Vektor stores a task change and its audit entry in one PostgreSQL transaction. I tested that a failed audit insert rolls back the edit.
 
-[Task demo](https://zhusupekova.github.io/Vektor/) · [API reference](https://zhusupekova.github.io/Vektor/api-docs/) · [Database code](https://github.com/zhusupekova/vektor-crm/blob/main/src/db/taskWrites.ts) · [Permission and rollback tests](https://github.com/zhusupekova/vektor-crm/blob/main/tests/tasks.test.mjs) · [CI and coverage](https://github.com/zhusupekova/vektor-crm/actions)
+[Open CRM](https://teamflow-crm.ai.studio/) · [API reference](https://zhusupekova.github.io/Vektor/api-docs/) · [Database code](https://github.com/zhusupekova/vektor-crm/blob/main/src/db/taskWrites.ts) · [Permission and rollback tests](https://github.com/zhusupekova/vektor-crm/blob/main/tests/tasks.test.mjs) · [CI and coverage](https://github.com/zhusupekova/vektor-crm/actions)
 
 ### [SyncFlow Hub](https://github.com/zhusupekova/syncflow-integrations) · Payment sandbox
 
-A payment provider can send the same event twice. I stored event IDs in SQLite to prevent duplicate fulfillment across restarts and added a retry queue for failed background jobs.
+Run an analytics job in the hosted queue and follow its progress. In the GitHub edition, I also used SQLite to prevent duplicate fulfillment when payment events are replayed after a restart.
 
-[Storefront demo](https://zhusupekova.github.io/SyncFlow-Hub/) · [Queue implementation](https://github.com/zhusupekova/syncflow-integrations/blob/main/server/queue.ts) · [Replay and recovery tests](https://github.com/zhusupekova/syncflow-integrations/blob/main/tests/payments.test.mjs) · [CI and coverage](https://github.com/zhusupekova/syncflow-integrations/actions)
+[Open queue demo](https://syncflow-hub.ai.studio/) · [Queue implementation](https://github.com/zhusupekova/syncflow-integrations/blob/main/server/queue.ts) · [Replay and recovery tests](https://github.com/zhusupekova/syncflow-integrations/blob/main/tests/payments.test.mjs) · [CI and coverage](https://github.com/zhusupekova/syncflow-integrations/actions)
 
 ### [Fetchy](https://github.com/zhusupekova/fetchy-delivery) · Delivery prototype
 
@@ -34,7 +34,7 @@ I connected the customer and courier views through shared browser state. Open th
 <details>
 <summary>Local setup and demo limits</summary>
 
-The public demos run in the browser. For Vektor's PostgreSQL-backed API and SyncFlow's worker and SQLite ledger, follow the local setup in each repository. SyncFlow simulates payments without charging a card. In the public SyncFlow preview, server operations, including the E2E flow, are disabled.
+Use sample data only. Vektor uses Google sign-in and PostgreSQL. SyncFlow runs a background worker, but its hosted state can reset on restart. The SQLite recovery tests run in the separate GitHub edition.
 
 </details>
 
