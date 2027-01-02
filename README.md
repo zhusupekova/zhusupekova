@@ -11,6 +11,8 @@ I build web applications with React, TypeScript, Node.js and PostgreSQL. I enjoy
 
 ## Three projects to explore
 
+Architecture guides · [Vektor](https://github.com/zhusupekova/vektor-crm/blob/main/docs/engineering.md#implementation-guide) · [SyncFlow Hub](https://github.com/zhusupekova/syncflow-integrations/blob/main/docs/engineering.md#implementation-guide) · [Fetchy](https://github.com/zhusupekova/fetchy-delivery/blob/main/docs/engineering.md#implementation-guide)
+
 ### [Vektor](https://github.com/zhusupekova/vektor-crm) · Team CRM
 
 What happens if a task update succeeds but its audit entry fails? I put both writes in one PostgreSQL transaction and tested that a failed log entry rolls back the edit.

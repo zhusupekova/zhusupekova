@@ -11,6 +11,8 @@
 
 ## Три проекта с примерами кода
 
+Архитектура проектов · [Vektor](https://github.com/zhusupekova/vektor-crm/blob/main/docs/engineering.md#implementation-guide) · [SyncFlow Hub](https://github.com/zhusupekova/syncflow-integrations/blob/main/docs/engineering.md#implementation-guide) · [Fetchy](https://github.com/zhusupekova/fetchy-delivery/blob/main/docs/engineering.md#implementation-guide)
+
 ### [Vektor](https://github.com/zhusupekova/vektor-crm) · CRM для команды
 
 Объединила изменение задачи и запись в журнал действий в одну транзакцию PostgreSQL. Если запись в журнал не проходит, изменение задачи отменяется. В тестах проверяю откат и права исполнителя.
